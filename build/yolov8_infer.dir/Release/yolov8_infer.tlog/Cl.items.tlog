@@ -1,0 +1,4 @@
+C:\Users\henry\Desktop\yolov8-ort-cpp\src\main.cpp;C:\Users\henry\Desktop\yolov8-ort-cpp\build\yolov8_infer.dir\Release\main.obj
+C:\Users\henry\Desktop\yolov8-ort-cpp\src\inference.cpp;C:\Users\henry\Desktop\yolov8-ort-cpp\build\yolov8_infer.dir\Release\inference.obj
+C:\Users\henry\Desktop\yolov8-ort-cpp\src\preprocess.cpp;C:\Users\henry\Desktop\yolov8-ort-cpp\build\yolov8_infer.dir\Release\preprocess.obj
+C:\Users\henry\Desktop\yolov8-ort-cpp\src\postprocess.cpp;C:\Users\henry\Desktop\yolov8-ort-cpp\build\yolov8_infer.dir\Release\postprocess.obj

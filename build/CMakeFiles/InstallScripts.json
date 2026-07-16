@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/henry/Desktop/yolov8-ort-cpp/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

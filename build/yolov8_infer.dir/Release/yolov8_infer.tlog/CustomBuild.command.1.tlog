@@ -1,0 +1,10 @@
+^C:\USERS\HENRY\DESKTOP\YOLOV8-ORT-CPP\CMAKELISTS.TXT
+setlocal
+E:\CMake\bin\cmake.exe -SC:/Users/henry/Desktop/yolov8-ort-cpp -BC:/Users/henry/Desktop/yolov8-ort-cpp/build --check-stamp-file C:/Users/henry/Desktop/yolov8-ort-cpp/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
